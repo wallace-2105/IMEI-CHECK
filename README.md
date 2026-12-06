@@ -188,3 +188,4 @@ A suíte com **22 testes automatizados** (`pytest`) valida toda a regra de negó
 - **Validade vs. Identificação:** um IMEI aprovado no cálculo de Luhn possui estrutura válida, mas pode não estar cadastrado na base pública.
 - **Escopo estritamente TAC:** a consulta identifica apenas fabricante/modelo atribuído aos 8 primeiros dígitos. Ela **não** verifica se o dispositivo está ligado, conectado à rede celular, com chip M2M ativo ou bloqueado na operadora, e **não** inventa classificações ausentes na base de origem.
 - **Uso externo para empresa**
+mais em breve 
