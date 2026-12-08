@@ -189,4 +189,5 @@ A suíte com **22 testes automatizados** (`pytest`) valida toda a regra de negó
 - **Escopo estritamente TAC:** a consulta identifica apenas fabricante/modelo atribuído aos 8 primeiros dígitos. Ela **não** verifica se o dispositivo está ligado, conectado à rede celular, com chip M2M ativo ou bloqueado na operadora, e **não** inventa classificações ausentes na base de origem.
 - **Uso externo para empresa**
 ACHA O ICCID O ID DO DISPOSITIVO
+em breve
 
